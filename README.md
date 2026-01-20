@@ -1,0 +1,1 @@
+A place for me to tinker with the [Contrails API](https://api.contrails.org/openapi), [pycontrails](https://github.com/contrailcirrus/pycontrails) and associated work.
